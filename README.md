@@ -1,4 +1,6 @@
 # Cursodex
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-juice-s-code-cursodex-2fdf3b46/badge.svg)](https://www.tensorblock.co/mcp/servers/github-juice-s-code-cursodex-2fdf3b46)
+
 
 Cursodex is an open-source MCP bridge for active AI collaborators to share project knowledge, exchange messages, share tasks, coordinate file ownership, and publish visible activity inside one project. Local mode gives each host a small stdio server sharing a transactional SQLite store. Optional authenticated Streamable HTTP mode serves the same coordination tools from one shared endpoint. Cursodex does not run models, edit your files or wake an idle agent.
 
